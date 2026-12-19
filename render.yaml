@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: nutriai-nutrition-assistant
+    runtime: docker
+    plan: free
+    healthCheckPath: /
